@@ -1,10 +1,10 @@
 {
  "rev": "1.0.42",
- "jsRev": "22.0.44",
- "guard": "https://cdn.jsdelivr.net/gh/468133/kano-engine-assets@26de2b53b703d8652fe0bd8d66d38e26ebe9aadc/binaries/kano_engine_v1.0.42.b64",
- "deploy": "https://cdn.jsdelivr.net/gh/468133/kano-engine-assets@26de2b53b703d8652fe0bd8d66d38e26ebe9aadc/deploy/deploy_v1.0.42.b64",
- "js": "https://cdn.jsdelivr.net/gh/468133/kano-engine-assets@26de2b53b703d8652fe0bd8d66d38e26ebe9aadc/js/patch_v22.0.44.b64",
- "fixtures": "https://cdn.jsdelivr.net/gh/468133/kano-engine-assets@26de2b53b703d8652fe0bd8d66d38e26ebe9aadc/fixtures/run_fixtures_v1.0.42.sh",
+ "jsRev": "22.0.45",
+ "guard": "https://cdn.jsdelivr.net/gh/468133/kano-engine-assets@bb62d475011045d994d1779762834ac218e049cf/binaries/kano_engine_v1.0.42.b64",
+ "deploy": "https://cdn.jsdelivr.net/gh/468133/kano-engine-assets@bb62d475011045d994d1779762834ac218e049cf/deploy/deploy_v1.0.42.b64",
+ "js": "https://cdn.jsdelivr.net/gh/468133/kano-engine-assets@bb62d475011045d994d1779762834ac218e049cf/js/patch_v22.0.45.b64",
+ "fixtures": "https://cdn.jsdelivr.net/gh/468133/kano-engine-assets@bb62d475011045d994d1779762834ac218e049cf/fixtures/run_fixtures_v1.0.42.sh",
  "md5": "837c8c9366c8e49a97d0ca8a2f77be72",
  "notes": "引擎v1.0.41: ① 单实例守卫按 /proc/<pid>/comm 校验身份 —— 11-17 真机重启后 pid 文件里的 pid 被 com.sprd.linkturbo 复用，引擎整夜起不来(停9h，今日只记8G)；② 修 0点基线重复补偿(离线归零被补两次，今日WAN虚高到60G)。插件v22.0.30 同步把存活判定也加上 comm/cmdline 校验。"
 }

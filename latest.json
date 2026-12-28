@@ -1,10 +1,10 @@
 {
  "rev": "1.0.48",
- "jsRev": "22.0.65",
- "guard": "https://cdn.jsdelivr.net/gh/468133/kano-engine-assets@aac4f08366031b258edde8a724cb47d585250751/binaries/kano_engine_v1.0.48.b64",
- "deploy": "https://cdn.jsdelivr.net/gh/468133/kano-engine-assets@aac4f08366031b258edde8a724cb47d585250751/deploy/deploy_v1.0.48.b64",
- "js": "https://cdn.jsdelivr.net/gh/468133/kano-engine-assets@aac4f08366031b258edde8a724cb47d585250751/js/patch_v22.0.65.b64",
- "fixtures": "https://cdn.jsdelivr.net/gh/468133/kano-engine-assets@aac4f08366031b258edde8a724cb47d585250751/fixtures/run_fixtures_v1.0.48.sh",
+ "jsRev": "22.0.66",
+ "guard": "https://cdn.jsdelivr.net/gh/468133/kano-engine-assets@84709f7feb62850e2df1732a0951d52300cfec3f/binaries/kano_engine_v1.0.48.b64",
+ "deploy": "https://cdn.jsdelivr.net/gh/468133/kano-engine-assets@84709f7feb62850e2df1732a0951d52300cfec3f/deploy/deploy_v1.0.48.b64",
+ "js": "https://cdn.jsdelivr.net/gh/468133/kano-engine-assets@84709f7feb62850e2df1732a0951d52300cfec3f/js/patch_v22.0.66.b64",
+ "fixtures": "https://cdn.jsdelivr.net/gh/468133/kano-engine-assets@84709f7feb62850e2df1732a0951d52300cfec3f/fixtures/run_fixtures_v1.0.48.sh",
  "md5": "996a01ca7078589c51bb186383b6580c",
- "notes": "引擎 v1.0.48 + 插件 v22.0.62：每设备额度规则(每日/本周期/每月，阈值 MB/GB，限速单位 KB/s、MB/s、Kbps、Mbps，超限限速或拉黑，次日自动解除/手动解除；内置守护，网页关闭仍生效，拉黑为内核 DROP 转发流量)；修复多标签/多页面保存规则时旧页面覆盖其它设备规则(改为按设备合并到磁盘最新)；修复重启后本周期窗口丢失/离线未同步；每小时用量与历史小时归档(设备趋势所选日24h)；设备趋势去内部上下滚动、点日期柱保持横向位置、小时标签为起始整点；设备行三操作按钮统一尺寸；守护v1.2修复mksh对>2GiB的字节阈值溢出(2.3GB/2.35GB可正常触发)并加原子单实例锁，消除busybox/mksh双循环互相清状态；v1.3固定TAB字段解析，拉黑仅用v4+v6 MAC DROP，不再依赖会轮换的IPv6备用地址；v1.4拉黑指纹去掉易变地址，隐私地址轮换不再重复重建/重置限速桶。"
+ "notes": "引擎 v1.0.48 + 插件 v22.0.62：每设备额度规则(每日/本周期/每月，阈值 MB/GB，限速单位 KB/s、MB/s、Kbps、Mbps，超限限速或拉黑，次日自动解除/手动解除；内置守护，网页关闭仍生效，拉黑为内核 DROP 转发流量)；修复多标签/多页面保存规则时旧页面覆盖其它设备规则(改为按设备合并到磁盘最新)；修复重启后本周期窗口丢失/离线未同步；每小时用量与历史小时归档(设备趋势所选日24h)；设备趋势去内部上下滚动、点日期柱保持横向位置、小时标签为起始整点；设备行三操作按钮统一尺寸；守护v1.5修复mksh对>2GiB的字节阈值溢出(2.3GB/2.35GB可正常触发)并加原子单实例锁，消除busybox/mksh双循环互相清状态；v1.3固定TAB字段解析，拉黑仅用v4+v6 MAC DROP，不再依赖会轮换的IPv6备用地址；v1.4拉黑指纹去掉易变地址，隐私地址轮换不再重复重建/重置限速桶；v1.5修复页面保存的规则最后一行无尾换行导致守护read跳过最后一台设备(iPhone)，保存补换行+守护容忍无尾换行旧文件。"
 }

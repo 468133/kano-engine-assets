@@ -1,10 +1,10 @@
 {
- "rev": "1.0.44",
- "jsRev": "22.0.47",
- "guard": "https://cdn.jsdelivr.net/gh/468133/kano-engine-assets@f02c726d0a5489f5dda88537245df618c51d9825/binaries/kano_engine_v1.0.44.b64",
- "deploy": "https://cdn.jsdelivr.net/gh/468133/kano-engine-assets@f02c726d0a5489f5dda88537245df618c51d9825/deploy/deploy_v1.0.44.b64",
- "js": "https://cdn.jsdelivr.net/gh/468133/kano-engine-assets@f02c726d0a5489f5dda88537245df618c51d9825/js/patch_v22.0.47.b64",
- "fixtures": "https://cdn.jsdelivr.net/gh/468133/kano-engine-assets@f02c726d0a5489f5dda88537245df618c51d9825/fixtures/run_fixtures_v1.0.44.sh",
- "md5": "d9e95c411de921cad111c68a30dc23c9",
- "notes": "引擎v1.0.41: ① 单实例守卫按 /proc/<pid>/comm 校验身份 —— 11-17 真机重启后 pid 文件里的 pid 被 com.sprd.linkturbo 复用，引擎整夜起不来(停9h，今日只记8G)；② 修 0点基线重复补偿(离线归零被补两次，今日WAN虚高到60G)。插件v22.0.30 同步把存活判定也加上 comm/cmdline 校验。"
+ "rev": "1.0.48",
+ "jsRev": "22.0.61",
+ "guard": "https://cdn.jsdelivr.net/gh/468133/kano-engine-assets@688c35270ec89093e96ed4fad2d298c075ed470e/binaries/kano_engine_v1.0.48.b64",
+ "deploy": "https://cdn.jsdelivr.net/gh/468133/kano-engine-assets@688c35270ec89093e96ed4fad2d298c075ed470e/deploy/deploy_v1.0.48.b64",
+ "js": "https://cdn.jsdelivr.net/gh/468133/kano-engine-assets@688c35270ec89093e96ed4fad2d298c075ed470e/js/patch_v22.0.61.b64",
+ "fixtures": "https://cdn.jsdelivr.net/gh/468133/kano-engine-assets@688c35270ec89093e96ed4fad2d298c075ed470e/fixtures/run_fixtures_v1.0.48.sh",
+ "md5": "996a01ca7078589c51bb186383b6580c",
+ "notes": "引擎 v1.0.48 + 插件 v22.0.61：每设备额度规则(每日/本周期/每月，阈值 MB/GB，限速单位 KB/s、MB/s、Kbps、Mbps，超限限速或拉黑，次日自动解除/手动解除；内置守护，网页关闭仍生效)；每小时用量与历史小时归档(设备趋势「所选日24h」可选有数据的日期)；修复重启后本周期窗口丢失/离线未同步；设备趋势去内部上下滚动、点日期柱保持横向位置、小时标签为起始整点(01时=01:00–02:00)；操作栏限速/用量规则/删除按钮统一尺寸。"
 }
